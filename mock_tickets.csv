@@ -1,0 +1,101 @@
+ticket_id,title,description,category,priority,status,created_date,customer_id
+TK-1000,Sample ticket 1,This is a sample support ticket description for ticket 1,Account Access,Medium,In Progress,2025-09-09 17:12:12.578964,CUST-9570
+TK-1001,Sample ticket 2,This is a sample support ticket description for ticket 2,Account Access,Low,In Progress,2025-09-09 17:12:12.578964,CUST-9048
+TK-1002,Sample ticket 3,This is a sample support ticket description for ticket 3,Feature Request,High,Open,2025-09-09 17:12:12.578964,CUST-5858
+TK-1003,Sample ticket 4,This is a sample support ticket description for ticket 4,Billing,Low,Resolved,2025-09-09 17:12:12.578964,CUST-8060
+TK-1004,Sample ticket 5,This is a sample support ticket description for ticket 5,Billing,Critical,Open,2025-09-09 17:12:12.578964,CUST-8814
+TK-1005,Sample ticket 6,This is a sample support ticket description for ticket 6,Technical Issue,Critical,In Progress,2025-09-09 17:12:12.578964,CUST-6958
+TK-1006,Sample ticket 7,This is a sample support ticket description for ticket 7,Billing,Critical,Closed,2025-09-09 17:12:12.578964,CUST-3043
+TK-1007,Sample ticket 8,This is a sample support ticket description for ticket 8,Bug Report,High,Closed,2025-09-09 17:12:12.578964,CUST-6202
+TK-1008,Sample ticket 9,This is a sample support ticket description for ticket 9,Billing,Low,In Progress,2025-09-09 17:12:12.578964,CUST-1605
+TK-1009,Sample ticket 10,This is a sample support ticket description for ticket 10,Feature Request,High,Closed,2025-09-09 17:12:12.578964,CUST-9542
+TK-1010,Sample ticket 11,This is a sample support ticket description for ticket 11,Account Access,Medium,In Progress,2025-09-09 17:12:12.578964,CUST-6157
+TK-1011,Sample ticket 12,This is a sample support ticket description for ticket 12,Bug Report,Critical,Open,2025-09-09 17:12:12.578964,CUST-8741
+TK-1012,Sample ticket 13,This is a sample support ticket description for ticket 13,Account Access,Critical,In Progress,2025-09-09 17:12:12.578964,CUST-4765
+TK-1013,Sample ticket 14,This is a sample support ticket description for ticket 14,Billing,Medium,Closed,2025-09-09 17:12:12.578964,CUST-5894
+TK-1014,Sample ticket 15,This is a sample support ticket description for ticket 15,Feature Request,Medium,Closed,2025-09-09 17:12:12.578964,CUST-3108
+TK-1015,Sample ticket 16,This is a sample support ticket description for ticket 16,Feature Request,Medium,Closed,2025-09-09 17:12:12.578964,CUST-1798
+TK-1016,Sample ticket 17,This is a sample support ticket description for ticket 17,Billing,Low,Open,2025-09-09 17:12:12.578964,CUST-2624
+TK-1017,Sample ticket 18,This is a sample support ticket description for ticket 18,Technical Issue,Critical,Open,2025-09-09 17:12:12.578964,CUST-2655
+TK-1018,Sample ticket 19,This is a sample support ticket description for ticket 19,Billing,Medium,Closed,2025-09-09 17:12:12.578964,CUST-8321
+TK-1019,Sample ticket 20,This is a sample support ticket description for ticket 20,Account Access,Low,Closed,2025-09-09 17:12:12.578964,CUST-5871
+TK-1020,Sample ticket 21,This is a sample support ticket description for ticket 21,Technical Issue,Low,Open,2025-09-09 17:12:12.578964,CUST-7697
+TK-1021,Sample ticket 22,This is a sample support ticket description for ticket 22,Feature Request,Medium,In Progress,2025-09-09 17:12:12.578964,CUST-2315
+TK-1022,Sample ticket 23,This is a sample support ticket description for ticket 23,Bug Report,High,In Progress,2025-09-09 17:12:12.578964,CUST-2017
+TK-1023,Sample ticket 24,This is a sample support ticket description for ticket 24,Feature Request,Low,Resolved,2025-09-09 17:12:12.578964,CUST-6658
+TK-1024,Sample ticket 25,This is a sample support ticket description for ticket 25,Feature Request,High,Resolved,2025-09-09 17:12:12.578964,CUST-7634
+TK-1025,Sample ticket 26,This is a sample support ticket description for ticket 26,Bug Report,Low,Closed,2025-09-09 17:12:12.578964,CUST-4761
+TK-1026,Sample ticket 27,This is a sample support ticket description for ticket 27,Feature Request,Low,Resolved,2025-09-09 17:12:12.578964,CUST-1695
+TK-1027,Sample ticket 28,This is a sample support ticket description for ticket 28,Technical Issue,High,Open,2025-09-09 17:12:12.578964,CUST-1102
+TK-1028,Sample ticket 29,This is a sample support ticket description for ticket 29,Technical Issue,Medium,Open,2025-09-09 17:12:12.578964,CUST-8649
+TK-1029,Sample ticket 30,This is a sample support ticket description for ticket 30,Technical Issue,Low,In Progress,2025-09-09 17:12:12.578964,CUST-9950
+TK-1030,Sample ticket 31,This is a sample support ticket description for ticket 31,Technical Issue,Low,In Progress,2025-09-09 17:12:12.578964,CUST-4704
+TK-1031,Sample ticket 32,This is a sample support ticket description for ticket 32,Feature Request,Medium,Open,2025-09-09 17:12:12.578964,CUST-1068
+TK-1032,Sample ticket 33,This is a sample support ticket description for ticket 33,Account Access,High,In Progress,2025-09-09 17:12:12.578964,CUST-3275
+TK-1033,Sample ticket 34,This is a sample support ticket description for ticket 34,Billing,High,Open,2025-09-09 17:12:12.578964,CUST-3538
+TK-1034,Sample ticket 35,This is a sample support ticket description for ticket 35,Billing,Low,Resolved,2025-09-09 17:12:12.578964,CUST-4580
+TK-1035,Sample ticket 36,This is a sample support ticket description for ticket 36,Billing,High,Open,2025-09-09 17:12:12.578964,CUST-3592
+TK-1036,Sample ticket 37,This is a sample support ticket description for ticket 37,Billing,Low,Open,2025-09-09 17:12:12.578964,CUST-6830
+TK-1037,Sample ticket 38,This is a sample support ticket description for ticket 38,Account Access,High,Open,2025-09-09 17:12:12.578964,CUST-4428
+TK-1038,Sample ticket 39,This is a sample support ticket description for ticket 39,Account Access,Critical,Resolved,2025-09-09 17:12:12.578964,CUST-1432
+TK-1039,Sample ticket 40,This is a sample support ticket description for ticket 40,Bug Report,Low,Closed,2025-09-09 17:12:12.578964,CUST-6830
+TK-1040,Sample ticket 41,This is a sample support ticket description for ticket 41,Billing,Low,Closed,2025-09-09 17:12:12.581917,CUST-1742
+TK-1041,Sample ticket 42,This is a sample support ticket description for ticket 42,Account Access,High,Open,2025-09-09 17:12:12.581917,CUST-1040
+TK-1042,Sample ticket 43,This is a sample support ticket description for ticket 43,Technical Issue,Low,In Progress,2025-09-09 17:12:12.581917,CUST-4448
+TK-1043,Sample ticket 44,This is a sample support ticket description for ticket 44,Feature Request,Medium,Resolved,2025-09-09 17:12:12.581917,CUST-8942
+TK-1044,Sample ticket 45,This is a sample support ticket description for ticket 45,Feature Request,Critical,Resolved,2025-09-09 17:12:12.581917,CUST-2164
+TK-1045,Sample ticket 46,This is a sample support ticket description for ticket 46,Technical Issue,High,Resolved,2025-09-09 17:12:12.581917,CUST-5264
+TK-1046,Sample ticket 47,This is a sample support ticket description for ticket 47,Technical Issue,Low,Open,2025-09-09 17:12:12.581917,CUST-1979
+TK-1047,Sample ticket 48,This is a sample support ticket description for ticket 48,Billing,Low,Resolved,2025-09-09 17:12:12.581917,CUST-7358
+TK-1048,Sample ticket 49,This is a sample support ticket description for ticket 49,Feature Request,Critical,Closed,2025-09-09 17:12:12.581917,CUST-2612
+TK-1049,Sample ticket 50,This is a sample support ticket description for ticket 50,Technical Issue,Medium,Closed,2025-09-09 17:12:12.581917,CUST-7788
+TK-1050,Sample ticket 51,This is a sample support ticket description for ticket 51,Bug Report,Low,Resolved,2025-09-09 17:12:12.581917,CUST-6906
+TK-1051,Sample ticket 52,This is a sample support ticket description for ticket 52,Account Access,Critical,In Progress,2025-09-09 17:12:12.581917,CUST-6233
+TK-1052,Sample ticket 53,This is a sample support ticket description for ticket 53,Technical Issue,High,Closed,2025-09-09 17:12:12.581917,CUST-1401
+TK-1053,Sample ticket 54,This is a sample support ticket description for ticket 54,Feature Request,Critical,In Progress,2025-09-09 17:12:12.581917,CUST-7241
+TK-1054,Sample ticket 55,This is a sample support ticket description for ticket 55,Bug Report,Low,In Progress,2025-09-09 17:12:12.581917,CUST-7339
+TK-1055,Sample ticket 56,This is a sample support ticket description for ticket 56,Technical Issue,High,Resolved,2025-09-09 17:12:12.581917,CUST-2454
+TK-1056,Sample ticket 57,This is a sample support ticket description for ticket 57,Technical Issue,Critical,Open,2025-09-09 17:12:12.581917,CUST-4426
+TK-1057,Sample ticket 58,This is a sample support ticket description for ticket 58,Feature Request,Low,Open,2025-09-09 17:12:12.581917,CUST-7580
+TK-1058,Sample ticket 59,This is a sample support ticket description for ticket 59,Bug Report,High,Closed,2025-09-09 17:12:12.581917,CUST-2488
+TK-1059,Sample ticket 60,This is a sample support ticket description for ticket 60,Account Access,Low,Open,2025-09-09 17:12:12.581917,CUST-4577
+TK-1060,Sample ticket 61,This is a sample support ticket description for ticket 61,Billing,High,Closed,2025-09-09 17:12:12.581917,CUST-7176
+TK-1061,Sample ticket 62,This is a sample support ticket description for ticket 62,Bug Report,Critical,Resolved,2025-09-09 17:12:12.581917,CUST-4306
+TK-1062,Sample ticket 63,This is a sample support ticket description for ticket 63,Account Access,High,Open,2025-09-09 17:12:12.581917,CUST-6394
+TK-1063,Sample ticket 64,This is a sample support ticket description for ticket 64,Feature Request,Critical,Closed,2025-09-09 17:12:12.581917,CUST-8854
+TK-1064,Sample ticket 65,This is a sample support ticket description for ticket 65,Bug Report,Critical,In Progress,2025-09-09 17:12:12.581917,CUST-2867
+TK-1065,Sample ticket 66,This is a sample support ticket description for ticket 66,Account Access,Critical,Closed,2025-09-09 17:12:12.581917,CUST-4195
+TK-1066,Sample ticket 67,This is a sample support ticket description for ticket 67,Bug Report,Medium,Closed,2025-09-09 17:12:12.581917,CUST-4558
+TK-1067,Sample ticket 68,This is a sample support ticket description for ticket 68,Bug Report,Critical,Resolved,2025-09-09 17:12:12.581917,CUST-1977
+TK-1068,Sample ticket 69,This is a sample support ticket description for ticket 69,Billing,High,Closed,2025-09-09 17:12:12.581917,CUST-9294
+TK-1069,Sample ticket 70,This is a sample support ticket description for ticket 70,Billing,High,In Progress,2025-09-09 17:12:12.581917,CUST-3248
+TK-1070,Sample ticket 71,This is a sample support ticket description for ticket 71,Bug Report,Low,Closed,2025-09-09 17:12:12.581917,CUST-9814
+TK-1071,Sample ticket 72,This is a sample support ticket description for ticket 72,Billing,Medium,In Progress,2025-09-09 17:12:12.581917,CUST-5136
+TK-1072,Sample ticket 73,This is a sample support ticket description for ticket 73,Feature Request,Low,In Progress,2025-09-09 17:12:12.581917,CUST-1121
+TK-1073,Sample ticket 74,This is a sample support ticket description for ticket 74,Feature Request,High,In Progress,2025-09-09 17:12:12.581917,CUST-7124
+TK-1074,Sample ticket 75,This is a sample support ticket description for ticket 75,Technical Issue,Medium,Open,2025-09-09 17:12:12.581917,CUST-8357
+TK-1075,Sample ticket 76,This is a sample support ticket description for ticket 76,Technical Issue,High,Closed,2025-09-09 17:12:12.581917,CUST-4401
+TK-1076,Sample ticket 77,This is a sample support ticket description for ticket 77,Bug Report,Low,Open,2025-09-09 17:12:12.581917,CUST-1518
+TK-1077,Sample ticket 78,This is a sample support ticket description for ticket 78,Feature Request,Low,Resolved,2025-09-09 17:12:12.581917,CUST-5629
+TK-1078,Sample ticket 79,This is a sample support ticket description for ticket 79,Feature Request,Critical,Closed,2025-09-09 17:12:12.581917,CUST-3640
+TK-1079,Sample ticket 80,This is a sample support ticket description for ticket 80,Bug Report,Critical,In Progress,2025-09-09 17:12:12.581917,CUST-7011
+TK-1080,Sample ticket 81,This is a sample support ticket description for ticket 81,Bug Report,High,In Progress,2025-09-09 17:12:12.581917,CUST-4190
+TK-1081,Sample ticket 82,This is a sample support ticket description for ticket 82,Bug Report,Low,Closed,2025-09-09 17:12:12.581917,CUST-6899
+TK-1082,Sample ticket 83,This is a sample support ticket description for ticket 83,Feature Request,Low,Open,2025-09-09 17:12:12.581917,CUST-9234
+TK-1083,Sample ticket 84,This is a sample support ticket description for ticket 84,Technical Issue,Low,Open,2025-09-09 17:12:12.581917,CUST-9812
+TK-1084,Sample ticket 85,This is a sample support ticket description for ticket 85,Billing,Medium,Closed,2025-09-09 17:12:12.582912,CUST-2130
+TK-1085,Sample ticket 86,This is a sample support ticket description for ticket 86,Bug Report,Critical,Open,2025-09-09 17:12:12.582912,CUST-7362
+TK-1086,Sample ticket 87,This is a sample support ticket description for ticket 87,Billing,Critical,Resolved,2025-09-09 17:12:12.582912,CUST-1325
+TK-1087,Sample ticket 88,This is a sample support ticket description for ticket 88,Technical Issue,High,Closed,2025-09-09 17:12:12.582912,CUST-1742
+TK-1088,Sample ticket 89,This is a sample support ticket description for ticket 89,Billing,Critical,Resolved,2025-09-09 17:12:12.582912,CUST-7495
+TK-1089,Sample ticket 90,This is a sample support ticket description for ticket 90,Billing,Medium,Resolved,2025-09-09 17:12:12.582912,CUST-3045
+TK-1090,Sample ticket 91,This is a sample support ticket description for ticket 91,Bug Report,Critical,Open,2025-09-09 17:12:12.582912,CUST-5956
+TK-1091,Sample ticket 92,This is a sample support ticket description for ticket 92,Bug Report,Critical,Open,2025-09-09 17:12:12.582912,CUST-2656
+TK-1092,Sample ticket 93,This is a sample support ticket description for ticket 93,Feature Request,High,Resolved,2025-09-09 17:12:12.582912,CUST-6353
+TK-1093,Sample ticket 94,This is a sample support ticket description for ticket 94,Technical Issue,High,Resolved,2025-09-09 17:12:12.582912,CUST-4889
+TK-1094,Sample ticket 95,This is a sample support ticket description for ticket 95,Bug Report,High,In Progress,2025-09-09 17:12:12.582912,CUST-5066
+TK-1095,Sample ticket 96,This is a sample support ticket description for ticket 96,Account Access,Critical,Resolved,2025-09-09 17:12:12.582912,CUST-9151
+TK-1096,Sample ticket 97,This is a sample support ticket description for ticket 97,Feature Request,Low,Closed,2025-09-09 17:12:12.582912,CUST-9450
+TK-1097,Sample ticket 98,This is a sample support ticket description for ticket 98,Bug Report,Low,Resolved,2025-09-09 17:12:12.582912,CUST-5997
+TK-1098,Sample ticket 99,This is a sample support ticket description for ticket 99,Feature Request,High,Resolved,2025-09-09 17:12:12.582912,CUST-6741
+TK-1099,Sample ticket 100,This is a sample support ticket description for ticket 100,Technical Issue,Low,In Progress,2025-09-09 17:12:12.582912,CUST-8735
